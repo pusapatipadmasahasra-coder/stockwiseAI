@@ -1,0 +1,2 @@
+# stockwiseAI
+ai based system
